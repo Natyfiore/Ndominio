@@ -6,9 +6,9 @@
 
 ## Instalación
 
-```bash $ git clone https://github.com/Natyfiore/Ndominio```
+```bash $ git clone https://github.com/SamaelAS/Subdominios```
 
-```bash $ cd Ndominio```
+```bash $ cd ctfr```
 
 ```bash $ pip3 install -r requirements.txt```
 
