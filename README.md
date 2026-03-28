@@ -1,0 +1,2 @@
+# Ndominio
+Script termux
